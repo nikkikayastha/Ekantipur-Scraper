@@ -1,0 +1,3 @@
+Prompt 1: Create a Playwright Python skeleton with sync_playwright 
+Prompt 2: How to safely handle missing elements in Playwright Python, give an example in this code: 
+Prompt 3: How to write scraped Playwright data to JSON with UTF-8 encoding, give an example
